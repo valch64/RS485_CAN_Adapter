@@ -175,7 +175,7 @@ static const char PAGE_HEAD[] =
 "input[type=checkbox]{display:inline;width:auto}fieldset{margin:1em 0}button{padding:.6em 1.2em}"
 "#st{background:#eef;padding:.6em;border-radius:6px;font-family:monospace;font-size:.85em;white-space:pre-wrap}"
 "@media(prefers-color-scheme:dark){body{background:#111;color:#ddd}#st{background:#223}input{background:#222;color:#ddd;border:1px solid #555}}"
-"</style></head><body><h2>Pylon V3.5 &#8644; legacy converter</h2><div id='st'>...</div>";
+"</style></head><body><h2>Pylon V3.5 &#8644; RS485 converter</h2><div id='st'>...</div>";
 
 static const char PAGE_TAIL[] =
 "<fieldset><legend>OTA (.bin)</legend><input type='file' id='f' accept='.bin'>"
